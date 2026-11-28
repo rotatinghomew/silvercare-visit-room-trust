@@ -37,7 +37,7 @@ class LocalSourceTest(unittest.TestCase):
     def test_records_and_identity(self):
         code, index = self.request("/records")
         self.assertEqual(code, 200)
-        fixtures = json.loads((Path(__file__).parent / "fixtures" / "records.json").read_text())
+        fixtures = json.loads((Path(__file__).resolve().parents[1] / "fixtures" / "records.json").read_text())
         self.assertEqual(index["catalogs"], sorted(fixtures))
         for catalog, expected in fixtures.items():
             with self.subTest(catalog=catalog):
@@ -47,7 +47,7 @@ class LocalSourceTest(unittest.TestCase):
                     self.assertEqual(self.request(f"/records/{catalog}/{record['id']}"), (200, record))
 
     def test_transport_recovery(self):
-        operations = json.loads((Path(__file__).parent / "fixtures" / "operations.json").read_text())
+        operations = json.loads((Path(__file__).resolve().parents[1] / "fixtures" / "operations.json").read_text())
         for action, config in operations.items():
             with self.subTest(action=action):
                 message_id = next(iter(config["lost_replies"]), "wire-check")

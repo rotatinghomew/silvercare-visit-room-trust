@@ -7,7 +7,7 @@
 使用 Python 3.11，仅依赖标准库。
 
 ```sh
-python3 -m unittest discover -v
+python3 -m unittest discover -s tests -v
 python3 peer_source.py --port 8765
 ```
 
