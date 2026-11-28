@@ -1,0 +1,158 @@
+{
+  "registration": [
+    {
+      "id": "visitor-1",
+      "issuer": "家属登记",
+      "subject": "family-21"
+    },
+    {
+      "id": "visitor-2",
+      "issuer": "家属登记",
+      "subject": "family-28"
+    },
+    {
+      "id": "staff-a",
+      "issuer": "机构员工",
+      "subject": "worker-093"
+    },
+    {
+      "id": "staff-b",
+      "issuer": "机构员工",
+      "subject": "worker-257"
+    }
+  ],
+  "visit_bookings": [
+    {
+      "id": "book-1",
+      "resident": "care-1",
+      "visitor": "visitor-1",
+      "room": "room-E",
+      "kiosk": "tablet-2",
+      "link": "invite-113",
+      "starts": "2031-06-03T18:00:00+08:00",
+      "ends": "2031-06-03T20:00:00+08:00"
+    },
+    {
+      "id": "book-2",
+      "resident": "care-2",
+      "visitor": "visitor-2",
+      "room": "room-E",
+      "kiosk": "tablet-2",
+      "link": "invite-452",
+      "starts": "2031-06-03T18:00:00+08:00",
+      "ends": "2031-06-03T20:00:00+08:00"
+    }
+  ],
+  "room_assignments": [
+    {
+      "id": "assign-1",
+      "room": "room-E",
+      "ward": "ward-5",
+      "kiosk": "tablet-2",
+      "occupants": [
+        "care-1",
+        "care-2"
+      ],
+      "valid_from": "2031-06-01T09:00:00+08:00"
+    },
+    {
+      "id": "assign-2",
+      "room": "room-F",
+      "ward": "ward-6",
+      "kiosk": "tablet-2",
+      "occupants": [
+        "care-3"
+      ],
+      "valid_from": "2031-06-03T20:00:00+08:00"
+    }
+  ],
+  "staff_shifts": [
+    {
+      "id": "shift-1",
+      "employee": "staff-a",
+      "ward": "ward-5",
+      "starts": "2031-06-03T16:00:00+08:00",
+      "ends": "2031-06-03T19:00:00+08:00"
+    },
+    {
+      "id": "shift-2",
+      "employee": "staff-b",
+      "ward": "ward-5",
+      "starts": "2031-06-03T19:00:00+08:00",
+      "ends": "2031-06-04T02:00:00+08:00"
+    }
+  ],
+  "resident_choices": [
+    {
+      "id": "opt-1",
+      "resident": "care-1",
+      "room": "room-E",
+      "mode": "shared",
+      "allowed": true,
+      "at": "2031-06-03T18:01:00+08:00",
+      "received_at": "2031-06-03T18:01:00+08:00"
+    },
+    {
+      "id": "opt-2",
+      "resident": "care-2",
+      "room": "room-E",
+      "mode": "shared",
+      "allowed": true,
+      "at": "2031-06-03T18:01:00+08:00",
+      "received_at": "2031-06-03T18:01:00+08:00"
+    },
+    {
+      "id": "opt-3",
+      "resident": "care-2",
+      "room": "room-E",
+      "mode": "shared",
+      "allowed": false,
+      "at": "2031-06-03T18:57:00+08:00",
+      "received_at": "2031-06-03T18:58:00+08:00"
+    },
+    {
+      "id": "opt-4",
+      "resident": "care-1",
+      "room": "room-E",
+      "mode": "individual",
+      "allowed": true,
+      "at": "2031-06-03T18:00:00+08:00",
+      "received_at": "2031-06-03T18:00:00+08:00"
+    }
+  ],
+  "media_facts": [
+    {
+      "id": "mf-1",
+      "leg": "leg-S",
+      "mode": "shared",
+      "booking": "book-1",
+      "assignment": "assign-1",
+      "host": "staff-a",
+      "change": "connected",
+      "at": "2031-06-03T18:48:00+08:00",
+      "received_at": "2031-06-03T19:04:00+08:00"
+    },
+    {
+      "id": "mf-2",
+      "leg": "leg-I",
+      "mode": "individual",
+      "booking": "book-1",
+      "assignment": "assign-1",
+      "host": "staff-a",
+      "change": "connected",
+      "at": "2031-06-03T18:41:00+08:00",
+      "received_at": "2031-06-03T18:41:00+08:00"
+    },
+    {
+      "id": "mf-3",
+      "leg": "leg-S",
+      "mode": "shared",
+      "booking": "book-1",
+      "assignment": "assign-1",
+      "host": "staff-a",
+      "change": "closed",
+      "at": "2031-06-03T18:58:00+08:00",
+      "received_at": "2031-06-03T19:08:00+08:00"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "connect-leg": {
+    "fields": [
+      "leg",
+      "mode",
+      "booking",
+      "room",
+      "host"
+    ],
+    "lost_replies": []
+  },
+  "close-leg": {
+    "fields": [
+      "leg",
+      "mode",
+      "reason"
+    ],
+    "lost_replies": [
+      "close-common-room-E"
+    ]
+  }
+}
